@@ -1,0 +1,12 @@
+.env
+*.p8
+*.pem
+.venv/
+__pycache__/
+.DS_Store
+
+# downloaded datasets and raw results
+decision-benchmark/data/
+decision-benchmark/results/pilot/
+decision-benchmark/results/main/
+postgres-mirroring/results/
